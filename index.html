@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>BRIGHTER E-Commerce</title>
+<style>
+:root{
+    --primary:#0f172a;
+    --accent:#38bdf8;
+    --bg:#f8fafc;
+    --card:#ffffff;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+    scroll-behavior:smooth;
+}
+body{
+    background:var(--bg);
+    color:#111827;
+}
+header{
+    background:linear-gradient(90deg,var(--primary),#1e293b);
+    color:white;
+    padding:18px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:var(--accent);
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:18px;
+    font-weight:bold;
+}
+.hero{
+    padding:70px 20px;
+    text-align:center;
+    background:linear-gradient(to right,#0ea5e9,#2563eb);
+    color:white;
+}
+.hero h1{
+    font-size:42px;
+    margin-bottom:15px;
+}
+.hero p{
+    font-size:18px;
+}
+section{
+    padding:50px 30px;
+}
+.section-title{
+    font-size:30px;
+    margin-bottom:25px;
+    color:var(--primary);
+    border-left:6px solid var(--accent);
+    padding-left:12px;
+}
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:20px;
+}
+.card{
+    background:var(--card);
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+.card:hover{
+    transform:translateY(-6px);
+}
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+.card-content{
+    padding:15px;
+}
+.card h3{
+    margin-bottom:10px;
+}
+.price{
+    color:#2563eb;
+    font-weight:bold;
+    font-size:18px;
+    margin-bottom:10px;
+}
+.btn{
+    display:inline-block;
+    width:100%;
+    text-align:center;
+    padding:12px;
+    background:var(--accent);
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+.contact{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+.contact a{
+    color:#38bdf8;
+    text-decoration:none;
+    font-weight:bold;
+}
+footer{
+    background:#020617;
+    color:#94a3b8;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">⚡ BRIGHTER</div>
+    <nav>
+        <a href="#clothes">Clothes</a>
+        <a href="#electronics">Electronics</a>
+        <a href="#shoes">Shoes</a>
+        <a href="#stationaries">Stationaries</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Welcome to BRIGHTER</h1>
+    <p>Your Modern Digital Marketplace for Fashion, Electronics, Shoes & Stationaries</p>
+</div>
+
+<section id="clothes">
+    <h2 class="section-title">Clothes</h2>
+    <div class="products">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab" alt="">
+            <div class="card-content">
+                <h3>Classic T-Shirt</h3>
+                <div class="price">Ksh 799</div>
+                <a href="#" class="btn">Buy Now</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246" alt="">
+            <div class="card-content">
+                <h3>Blue Hoodie</h3>
+                <div class="price">Ksh 1,499</div>
+                <a href="#" class="btn">Buy Now</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="electronics">
+    <h2 class="section-title">Electronics</h2>
+    <div class="products">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9" alt="">
+            <div class="card-content">
+                <h3>Smartphone</h3>
+                <div class="price">Ksh 18,500</div>
+                <a href="#" class="btn">Buy Now</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1580894908361-967195033215" alt="">
+            <div class="card-content">
+                <h3>Laptop</h3>
+                <div class="price">Ksh 65,000</div>
+                <a href="#" class="btn">Buy Now</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="shoes">
+    <h2 class="section-title">Shoes</h2>
+    <div class="products">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff" alt="">
+            <div class="card-content">
+                <h3>Running Sneakers</h3>
+                <div class="price">Ksh 2,999</div>
+                <a href="#" class="btn">Buy Now</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1543508282-6319a3e2621f" alt="">
+            <div class="card-content">
+                <h3>Leather Shoes</h3>
+                <div class="price">Ksh 4,200</div>
+                <a href="#" class="btn">Buy Now</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="stationaries">
+    <h2 class="section-title">Stationaries</h2>
+    <div class="products">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1517842645767-c639042777db" alt="">
+            <div class="card-content">
+                <h3>Notebook Pack</h3>
+                <div class="price">Ksh 350</div>
+                <a href="#" class="btn">Buy Now</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1588072432836-e10032774350" alt="">
+            <div class="card-content">
+                <h3>School Stationery Set</h3>
+                <div class="price">Ksh 650</div>
+                <a href="#" class="btn">Buy Now</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>WhatsApp: <a href="https://wa.me/254140891180">0140891180</a></p>
+</section>
+
+<footer>
+    © 2026 BRIGHTER E-Commerce. All Rights Reserved.
+</footer>
+
+</body>
+</html>
